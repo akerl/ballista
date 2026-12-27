@@ -4,7 +4,7 @@ require 'ballista/version'
 
 Gem::Specification.new do |s|
   s.name        = 'ballista'
-  s.version     = Ballista::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', Ballista::VERSION).delete_prefix('v')
   s.date        = Time.now.strftime('%Y-%m-%d')
   s.required_ruby_version = '>= 2.5.0'
 
