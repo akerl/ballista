@@ -5,7 +5,6 @@ require 'ballista/version'
 Gem::Specification.new do |s|
   s.name        = 'ballista'
   s.version     = ENV.fetch('GEM_VERSION', Ballista::VERSION).delete_prefix('v')
-  s.date        = Time.now.strftime('%Y-%m-%d')
   s.required_ruby_version = '>= 2.5.0'
 
   s.summary     = 'Projection tool for Ledger format'
@@ -24,4 +23,6 @@ Gem::Specification.new do |s|
   s.add_dependency 'mercenary', '~> 0.4.0'
 
   s.add_development_dependency 'goodcop', '~> 0.9.3'
+
+  s.metadata['rubygems_mfa_required'] = 'true'
 end
