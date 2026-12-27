@@ -15,7 +15,6 @@ Gem::Specification.new do |s|
   s.license     = 'MIT'
 
   s.files       = `git ls-files`.split
-  s.test_files  = `git ls-files spec/*`.split
   s.executables = ['ballista']
 
   s.add_dependency 'cymbal', '~> 2.0.0'
